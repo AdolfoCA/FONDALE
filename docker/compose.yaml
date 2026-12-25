@@ -1,0 +1,29 @@
+# Fondale with ROS 2 Humble.
+#
+#   docker compose -f docker/compose.yaml build
+#   docker compose -f docker/compose.yaml up                                             the app: http://localhost:8765
+#   docker compose -f docker/compose.yaml run --rm fondale launch config/example.yaml    only the terminal
+#   docker compose -f docker/compose.yaml run --rm fondale test
+#
+# Seabeds, missions and configuration files stay on your computer, in the folders beside this one.
+services:
+  fondale:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: fondale:humble
+    platform: linux/amd64            # Blender from blender.org is built for this processor
+    network_mode: host               # ROS 2 topics reach this computer and its network; the app is at localhost:8765
+    ipc: host                        # so that Fast DDS can share memory with ROS 2 nodes on this computer
+    pid: host
+    user: "${FONDALE_UID:-1000}:${FONDALE_GID:-1000}"   # your own user, so that new seabeds belong to you (see README)
+    env_file:
+      - path: fondale.env            # your key or token: copy fondale.env.example to fondale.env
+        required: false
+    volumes:
+      - ../worlds:/fondale/worlds
+      - ../missions:/fondale/missions
+      - ../config:/fondale/config
+      # - ./anthropic_api_key:/run/secrets/anthropic_api_key:ro     # a file with nothing but your API key, if fondale.env names it
+    stdin_open: true
+    tty: true

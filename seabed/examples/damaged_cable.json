@@ -1,0 +1,1863 @@
+{
+ "words": "a data cable on the seabed, damaged by a ship that dragged its anchor",
+ "recipe": {
+  "detail": 3,
+  "name": "Data cable hit by an anchor",
+  "story": "Last month a ship dragged its anchor across a data cable. The furrow runs in from the south, the cable has been pulled out of its trench, and the anchor lies where its chain gave way.",
+  "asked": [
+   {
+    "words": "data cable",
+    "look": "data cable",
+    "how_many": 1.0
+   },
+   {
+    "words": "dragged its anchor",
+    "look": "ship's anchor",
+    "how_many": 1.0
+   }
+  ],
+  "place": {
+   "kind": "bay",
+   "grain_mm": 0.25,
+   "waves_m": 0.4,
+   "waves_s": 3.0,
+   "waves_toward_deg": 330.0,
+   "sight_m": 5.0,
+   "salt_psu": 25.0,
+   "silting_cm_year": 0
+  },
+  "current": {
+   "toward_deg": 330.0,
+   "speed_m_s": 0.25
+  },
+  "water_depth_m": 4.8,
+  "bed": {
+   "kind": "sand",
+   "echo_db": -17.0,
+   "stones_db": 2.2,
+   "colour": "#a99a7a",
+   "patchy_db": -1
+  },
+  "relief": {
+   "slope_m": 0.5,
+   "down_toward_deg": 200.0,
+   "hills_m": 0.25,
+   "hills_length_m": 22.0,
+   "rough_cm": 0,
+   "rough_length_m": 0.9,
+   "natural_cm": -1
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 44.4,
+    "y": 38.1,
+    "radius": 1.5,
+    "height_m": 0.35
+   }
+  ],
+  "channels": [
+   {
+    "points": [
+     [
+      8.0,
+      20.5
+     ],
+     [
+      16.0,
+      21.6
+     ],
+     [
+      24.0,
+      23.4
+     ],
+     [
+      31.0,
+      25.2
+     ],
+     [
+      37.0,
+      26.8
+     ]
+    ],
+    "width": 1.1,
+    "depth_m": 0.22,
+    "years": 6.0
+   },
+   {
+    "points": [
+     [
+      50.0,
+      30.9
+     ],
+     [
+      54.0,
+      31.0
+     ],
+     [
+      62.0,
+      32.6
+     ],
+     [
+      70.0,
+      33.2
+     ]
+    ],
+    "width": 1.1,
+    "depth_m": 0.22,
+    "years": 6.0
+   },
+   {
+    "points": [
+     [
+      34.0,
+      2.0
+     ],
+     [
+      35.8,
+      10.0
+     ],
+     [
+      38.2,
+      19.0
+     ],
+     [
+      40.6,
+      26.5
+     ],
+     [
+      42.8,
+      33.0
+     ],
+     [
+      43.9,
+      36.6
+     ]
+    ],
+    "width": 2.6,
+    "depth_m": 0.5,
+    "years": 0.1
+   }
+  ],
+  "scars": [
+   {
+    "x": 38.0,
+    "y": 28.0,
+    "radius": 30.0,
+    "count": 6.0,
+    "length_m": 30.0,
+    "width_m": 0.5,
+    "depth_cm": 5.0,
+    "heading_deg": 40.0,
+    "spread_deg": 12.0,
+    "cause": "anchor",
+    "years": 2.0
+   }
+  ],
+  "patches": [
+   {
+    "x": 28.0,
+    "y": 38.0,
+    "radius": 9.0,
+    "kind": "shells",
+    "cover": 0.35,
+    "tall_m": 0
+   },
+   {
+    "x": 57.0,
+    "y": 40.0,
+    "radius": 8.0,
+    "kind": "gravel",
+    "cover": 0.5,
+    "tall_m": 0
+   },
+   {
+    "x": 22.0,
+    "y": 13.0,
+    "radius": 8.0,
+    "kind": "silt",
+    "cover": 0.5,
+    "tall_m": 0
+   }
+  ],
+  "rocks": [
+   {
+    "x": 60.0,
+    "y": 41.0,
+    "radius": 6.0,
+    "per_100_m2": 14.0,
+    "small_m": 0.15,
+    "large_m": 0.8
+   },
+   {
+    "x": 16.0,
+    "y": 32.0,
+    "radius": 5.0,
+    "per_100_m2": 9.0,
+    "small_m": 0.15,
+    "large_m": 0.6
+   }
+  ],
+  "lines": [
+   {
+    "name": "data cable",
+    "stuff": "rubber",
+    "diameter_m": 0.05,
+    "points": [
+     [
+      8.0,
+      20.5
+     ],
+     [
+      16.0,
+      21.6
+     ],
+     [
+      24.0,
+      23.4
+     ],
+     [
+      31.0,
+      25.2
+     ],
+     [
+      36.0,
+      26.4
+     ],
+     [
+      40.2,
+      28.6
+     ],
+     [
+      43.0,
+      31.8
+     ],
+     [
+      45.0,
+      32.2
+     ],
+     [
+      48.6,
+      31.2
+     ],
+     [
+      54.0,
+      31.0
+     ],
+     [
+      62.0,
+      32.6
+     ],
+     [
+      70.0,
+      33.2
+     ]
+    ],
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0
+   },
+   {
+    "name": "anchor chain",
+    "stuff": "rust",
+    "diameter_m": 0.09,
+    "points": [
+     [
+      43.9,
+      36.4
+     ],
+     [
+      43.0,
+      34.6
+     ],
+     [
+      41.4,
+      34.0
+     ],
+     [
+      40.1,
+      32.7
+     ],
+     [
+      38.3,
+      33.1
+     ],
+     [
+      37.5,
+      32.0
+     ]
+    ],
+    "buried": -1,
+    "growth": -1,
+    "years": 0.1
+   }
+  ],
+  "designs": [
+   {
+    "name": "ship's anchor",
+    "stuff": "rust",
+    "parts": [
+     {
+      "shape": "box",
+      "size": [
+       1.75,
+       0.24,
+       0.2
+      ],
+      "at": [
+       0.1,
+       0.0,
+       0.3
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "ring",
+      "size": [
+       0.42,
+       0.075,
+       0
+      ],
+      "at": [
+       1.12,
+       0.0,
+       0.3
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.42,
+       1.35,
+       0.34
+      ],
+      "at": [
+       -0.8,
+       0.0,
+       0.3
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       1.15,
+       0.3,
+       0.12
+      ],
+      "at": [
+       -0.35,
+       0.56,
+       0.52
+      ],
+      "turn": [
+       0.0,
+       -24.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       1.15,
+       0.3,
+       0.12
+      ],
+      "at": [
+       -0.35,
+       -0.56,
+       0.52
+      ],
+      "turn": [
+       0.0,
+       -24.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     }
+    ],
+    "kg": 900.0,
+    "metal_mm": 60.0
+   },
+   {
+    "name": "concrete mattress",
+    "stuff": "concrete",
+    "parts": [
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -1.05,
+       -0.84,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -1.05,
+       -0.42,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -1.05,
+       0.0,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -1.05,
+       0.42,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -1.05,
+       0.84,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.63,
+       -0.84,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.63,
+       -0.42,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.63,
+       0.0,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.63,
+       0.42,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.63,
+       0.84,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.21,
+       -0.84,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.21,
+       -0.42,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.21,
+       0.0,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.21,
+       0.42,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       -0.21,
+       0.84,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.21,
+       -0.84,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.21,
+       -0.42,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.21,
+       0.0,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.21,
+       0.42,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.21,
+       0.84,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.63,
+       -0.84,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.63,
+       -0.42,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.63,
+       0.0,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.63,
+       0.42,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       0.63,
+       0.84,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       1.05,
+       -0.84,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       1.05,
+       -0.42,
+       0.075
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       1.05,
+       0.0,
+       0.095
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       1.05,
+       0.42,
+       0.115
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.36,
+       0.36,
+       0.15
+      ],
+      "at": [
+       1.05,
+       0.84,
+       0.135
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -1.05,
+        -0.84,
+        0.075
+       ],
+       [
+        -0.63,
+        -0.84,
+        0.135
+       ],
+       [
+        -0.21,
+        -0.84,
+        0.115
+       ],
+       [
+        0.21,
+        -0.84,
+        0.095
+       ],
+       [
+        0.63,
+        -0.84,
+        0.075
+       ],
+       [
+        1.05,
+        -0.84,
+        0.135
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -1.05,
+        -0.42,
+        0.095
+       ],
+       [
+        -0.63,
+        -0.42,
+        0.075
+       ],
+       [
+        -0.21,
+        -0.42,
+        0.135
+       ],
+       [
+        0.21,
+        -0.42,
+        0.115
+       ],
+       [
+        0.63,
+        -0.42,
+        0.095
+       ],
+       [
+        1.05,
+        -0.42,
+        0.075
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -1.05,
+        0.0,
+        0.115
+       ],
+       [
+        -0.63,
+        0.0,
+        0.095
+       ],
+       [
+        -0.21,
+        0.0,
+        0.075
+       ],
+       [
+        0.21,
+        0.0,
+        0.135
+       ],
+       [
+        0.63,
+        0.0,
+        0.115
+       ],
+       [
+        1.05,
+        0.0,
+        0.095
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -1.05,
+        0.42,
+        0.135
+       ],
+       [
+        -0.63,
+        0.42,
+        0.115
+       ],
+       [
+        -0.21,
+        0.42,
+        0.095
+       ],
+       [
+        0.21,
+        0.42,
+        0.075
+       ],
+       [
+        0.63,
+        0.42,
+        0.135
+       ],
+       [
+        1.05,
+        0.42,
+        0.115
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -1.05,
+        0.84,
+        0.075
+       ],
+       [
+        -0.63,
+        0.84,
+        0.135
+       ],
+       [
+        -0.21,
+        0.84,
+        0.115
+       ],
+       [
+        0.21,
+        0.84,
+        0.095
+       ],
+       [
+        0.63,
+        0.84,
+        0.075
+       ],
+       [
+        1.05,
+        0.84,
+        0.135
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -1.05,
+        -0.84,
+        0.075
+       ],
+       [
+        -1.05,
+        -0.42,
+        0.095
+       ],
+       [
+        -1.05,
+        0.0,
+        0.115
+       ],
+       [
+        -1.05,
+        0.42,
+        0.135
+       ],
+       [
+        -1.05,
+        0.84,
+        0.075
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -0.63,
+        -0.84,
+        0.135
+       ],
+       [
+        -0.63,
+        -0.42,
+        0.075
+       ],
+       [
+        -0.63,
+        0.0,
+        0.095
+       ],
+       [
+        -0.63,
+        0.42,
+        0.115
+       ],
+       [
+        -0.63,
+        0.84,
+        0.135
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        -0.21,
+        -0.84,
+        0.115
+       ],
+       [
+        -0.21,
+        -0.42,
+        0.135
+       ],
+       [
+        -0.21,
+        0.0,
+        0.075
+       ],
+       [
+        -0.21,
+        0.42,
+        0.095
+       ],
+       [
+        -0.21,
+        0.84,
+        0.115
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        0.21,
+        -0.84,
+        0.095
+       ],
+       [
+        0.21,
+        -0.42,
+        0.115
+       ],
+       [
+        0.21,
+        0.0,
+        0.135
+       ],
+       [
+        0.21,
+        0.42,
+        0.075
+       ],
+       [
+        0.21,
+        0.84,
+        0.095
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        0.63,
+        -0.84,
+        0.075
+       ],
+       [
+        0.63,
+        -0.42,
+        0.095
+       ],
+       [
+        0.63,
+        0.0,
+        0.115
+       ],
+       [
+        0.63,
+        0.42,
+        0.135
+       ],
+       [
+        0.63,
+        0.84,
+        0.075
+       ]
+      ],
+      "stuff": "rope"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.025,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        1.05,
+        -0.84,
+        0.135
+       ],
+       [
+        1.05,
+        -0.42,
+        0.075
+       ],
+       [
+        1.05,
+        0.0,
+        0.095
+       ],
+       [
+        1.05,
+        0.42,
+        0.115
+       ],
+       [
+        1.05,
+        0.84,
+        0.135
+       ]
+      ],
+      "stuff": "rope"
+     }
+    ],
+    "kg": 1400.0,
+    "metal_mm": 0
+   },
+   {
+    "name": "repair joint",
+    "stuff": "steel",
+    "parts": [
+     {
+      "shape": "cylinder",
+      "size": [
+       0.26,
+       0.26,
+       1.5
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.13
+      ],
+      "turn": [
+       0.0,
+       90.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.26,
+       0.12,
+       0.4
+      ],
+      "at": [
+       0.95,
+       0.0,
+       0.13
+      ],
+      "turn": [
+       0.0,
+       90.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.12,
+       0.26,
+       0.4
+      ],
+      "at": [
+       -0.95,
+       0.0,
+       0.13
+      ],
+      "turn": [
+       0.0,
+       90.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     }
+    ],
+    "kg": 120.0,
+    "metal_mm": 8.0
+   }
+  ],
+  "things": [
+   {
+    "look": "ship's anchor",
+    "stand": "as placed",
+    "x": 44.2,
+    "y": 37.2,
+    "height_m": 0,
+    "heading_deg": 250.0,
+    "pitch_deg": -7.0,
+    "roll_deg": 8.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 0.1,
+    "came_by": "lost from a boat"
+   },
+   {
+    "look": "concrete mattress",
+    "stand": "as placed",
+    "x": 24.2,
+    "y": 23.5,
+    "height_m": 0,
+    "heading_deg": 14.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "concrete mattress",
+    "stand": "as placed",
+    "x": 57.6,
+    "y": 31.7,
+    "height_m": 0,
+    "heading_deg": 12.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "repair joint",
+    "stand": "as placed",
+    "x": 31.4,
+    "y": 25.4,
+    "height_m": 0,
+    "heading_deg": 14.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "crab pot",
+    "stand": "settle",
+    "x": 48.8,
+    "y": 24.4,
+    "height_m": 0,
+    "heading_deg": 30.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 1.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "crab pot",
+    "stand": "settle",
+    "x": 53.5,
+    "y": 22.2,
+    "height_m": 0,
+    "heading_deg": 100.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 1.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "crab pot",
+    "stand": "settle",
+    "x": 58.4,
+    "y": 20.6,
+    "height_m": 0,
+    "heading_deg": 70.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 1.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "barrel",
+    "stand": "settle",
+    "x": 29.8,
+    "y": 15.6,
+    "height_m": 0,
+    "heading_deg": 30.0,
+    "pitch_deg": 80.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 8.0,
+    "came_by": "lost from a boat"
+   },
+   {
+    "look": "tyre",
+    "stand": "settle",
+    "x": 20.3,
+    "y": 27.7,
+    "height_m": 0,
+    "heading_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 20.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 10.0,
+    "came_by": "lost from a boat"
+   }
+  ],
+  "heaps": [
+   {
+    "look": "boulder",
+    "x": 38.0,
+    "y": 26.0,
+    "radius": 24.0,
+    "count": 6,
+    "smallest": 0.4,
+    "largest": 0.9,
+    "buried": 0.3,
+    "growth": -1,
+    "years": 5000,
+    "came_by": "always here"
+   }
+  ]
+ }
+}

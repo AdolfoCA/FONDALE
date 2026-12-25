@@ -1,0 +1,1171 @@
+{
+ "words": "an old wooden pier with mussels on the piles, ropes and a fallen ladder",
+ "recipe": {
+  "detail": 3,
+  "name": "Old wooden pier",
+  "story": "Two rows of treated piles have carried this pier for sixty years. Mussels cover them and the ground below, one pile has fallen, and tyres still hang where boats used to lie.",
+  "asked": [
+   {
+    "words": "old wooden pier with mussels on the piles",
+    "look": "mussel pile",
+    "how_many": 8.0
+   },
+   {
+    "words": "ropes",
+    "look": "fallen rope",
+    "how_many": 2.0
+   },
+   {
+    "words": "fallen ladder",
+    "look": "ladder",
+    "how_many": 1.0
+   }
+  ],
+  "place": {
+   "kind": "pier",
+   "grain_mm": 0.055,
+   "waves_m": 0.3,
+   "waves_s": 3.0,
+   "waves_toward_deg": 270.0,
+   "sight_m": 4.6,
+   "salt_psu": 15.0,
+   "silting_cm_year": 0.3
+  },
+  "current": {
+   "toward_deg": 5.0,
+   "speed_m_s": 0.3
+  },
+  "water_depth_m": 4.6,
+  "bed": {
+   "kind": "silt",
+   "echo_db": -19.0,
+   "stones_db": 2.0,
+   "colour": "#7a7059",
+   "patchy_db": -1
+  },
+  "relief": {
+   "slope_m": 1.1,
+   "down_toward_deg": 90.0,
+   "hills_m": 0.2,
+   "hills_length_m": 18.0,
+   "rough_cm": 0,
+   "rough_length_m": 0.8,
+   "natural_cm": -1
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 36.0,
+    "y": 27.6,
+    "radius": 9.0,
+    "height_m": 0.15
+   }
+  ],
+  "channels": [],
+  "scars": [
+   {
+    "x": 38.0,
+    "y": 40.0,
+    "radius": 14.0,
+    "count": 7.0,
+    "length_m": 12.0,
+    "width_m": 0.3,
+    "depth_cm": 7.0,
+    "heading_deg": 10.0,
+    "spread_deg": 40.0,
+    "cause": "anchor",
+    "years": 5.0
+   }
+  ],
+  "patches": [
+   {
+    "x": 28.0,
+    "y": 27.7,
+    "radius": 6.5,
+    "kind": "mussels",
+    "cover": 0.55,
+    "tall_m": 0
+   },
+   {
+    "x": 44.0,
+    "y": 27.7,
+    "radius": 7.0,
+    "kind": "mussels",
+    "cover": 0.6,
+    "tall_m": 0
+   },
+   {
+    "x": 36.0,
+    "y": 27.6,
+    "radius": 14.0,
+    "kind": "shells",
+    "cover": 0.4,
+    "tall_m": 0
+   },
+   {
+    "x": 60.0,
+    "y": 42.0,
+    "radius": 7.0,
+    "kind": "seagrass",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 28,
+    "radius": 18,
+    "kind": "turf",
+    "cover": 0.4,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 28,
+    "radius": 14,
+    "kind": "string weed",
+    "cover": 0.35,
+    "tall_m": -1
+   }
+  ],
+  "rocks": [
+   {
+    "x": 18.0,
+    "y": 28.0,
+    "radius": 5.0,
+    "per_100_m2": 40.0,
+    "small_m": 0.2,
+    "large_m": 1.0
+   },
+   {
+    "x": 58.0,
+    "y": 17.0,
+    "radius": 7.0,
+    "per_100_m2": 10.0,
+    "small_m": 0.15,
+    "large_m": 0.6
+   }
+  ],
+  "lines": [
+   {
+    "name": "fallen rope",
+    "stuff": "rope",
+    "diameter_m": 0.045,
+    "points": [
+     [
+      31.0,
+      31.5
+     ],
+     [
+      33.0,
+      33.4
+     ],
+     [
+      35.8,
+      33.0
+     ],
+     [
+      37.0,
+      35.0
+     ],
+     [
+      40.0,
+      35.8
+     ],
+     [
+      41.4,
+      38.0
+     ]
+    ],
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0
+   },
+   {
+    "name": "fallen rope",
+    "stuff": "rope",
+    "diameter_m": 0.03,
+    "points": [
+     [
+      46.0,
+      23.6
+     ],
+     [
+      47.6,
+      21.9
+     ],
+     [
+      47.0,
+      20.0
+     ],
+     [
+      49.4,
+      19.0
+     ],
+     [
+      50.4,
+      17.0
+     ]
+    ],
+    "years": 6.0,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "name": "chain",
+    "stuff": "rust",
+    "diameter_m": 0.07,
+    "points": [
+     [
+      26.0,
+      23.4
+     ],
+     [
+      28.4,
+      21.4
+     ],
+     [
+      31.0,
+      21.8
+     ],
+     [
+      33.4,
+      19.5
+     ]
+    ],
+    "buried": -1,
+    "growth": -1,
+    "years": 25.0
+   }
+  ],
+  "designs": [
+   {
+    "name": "mussel pile",
+    "stuff": "treated wood",
+    "parts": [
+     {
+      "shape": "cylinder",
+      "size": [
+       0.34,
+       0.32,
+       6.6
+      ],
+      "at": [
+       0.0,
+       0.0,
+       2.3
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.4,
+       0.5,
+       0.9
+      ],
+      "at": [
+       0.0,
+       0.0,
+       1.3
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.5,
+       0.54,
+       1.1
+      ],
+      "at": [
+       0.0,
+       0.0,
+       2.3
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.54,
+       0.4,
+       1.0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       3.35
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     },
+     {
+      "shape": "ball",
+      "size": [
+       0.3,
+       0.34,
+       0.5
+      ],
+      "at": [
+       0.2,
+       0.1,
+       1.9
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     },
+     {
+      "shape": "ball",
+      "size": [
+       0.34,
+       0.3,
+       0.6
+      ],
+      "at": [
+       -0.18,
+       0.14,
+       2.7
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     },
+     {
+      "shape": "ball",
+      "size": [
+       0.3,
+       0.3,
+       0.5
+      ],
+      "at": [
+       0.05,
+       -0.22,
+       3.1
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     }
+    ],
+    "kg": 650.0,
+    "metal_mm": 0
+   },
+   {
+    "name": "fallen pile",
+    "stuff": "treated wood",
+    "parts": [
+     {
+      "shape": "cylinder",
+      "size": [
+       0.33,
+       0.35,
+       5.4
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.18
+      ],
+      "turn": [
+       0.0,
+       90.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.46,
+       0.5,
+       1.4
+      ],
+      "at": [
+       0.6,
+       0.0,
+       0.2
+      ],
+      "turn": [
+       0.0,
+       90.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "growth"
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.05,
+       0.05,
+       0.6
+      ],
+      "at": [
+       2.2,
+       0.0,
+       0.35
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     }
+    ],
+    "kg": 400.0,
+    "metal_mm": 0
+   },
+   {
+    "name": "ladder",
+    "stuff": "wood",
+    "parts": [
+     {
+      "shape": "box",
+      "size": [
+       3.4,
+       0.09,
+       0.06
+      ],
+      "at": [
+       0.0,
+       0.22,
+       0.045
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       3.4,
+       0.09,
+       0.06
+      ],
+      "at": [
+       0.0,
+       -0.22,
+       0.045
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       -1.5,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       -1.2,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       -0.9,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       -0.6,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       0.3,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       0.6,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       1.2,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "cylinder",
+      "size": [
+       0.04,
+       0.04,
+       0.44
+      ],
+      "at": [
+       1.5,
+       0.0,
+       0.045
+      ],
+      "turn": [
+       90.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     }
+    ],
+    "kg": 25.0,
+    "metal_mm": 0
+   },
+   {
+    "name": "pier beam",
+    "stuff": "treated wood",
+    "parts": [
+     {
+      "shape": "box",
+      "size": [
+       4.6,
+       0.24,
+       0.24
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.12
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": ""
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.3,
+       0.3,
+       0.02
+      ],
+      "at": [
+       1.9,
+       0.0,
+       0.25
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "rust"
+     }
+    ],
+    "kg": 150.0,
+    "metal_mm": 0
+   }
+  ],
+  "things": [
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 38.8,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 148.0,
+    "pitch_deg": 1.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 22.0,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 0.0,
+    "pitch_deg": -2.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 22.0,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 90.0,
+    "pitch_deg": 1.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 26.2,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 37.0,
+    "pitch_deg": 0.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 26.2,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 127.0,
+    "pitch_deg": -2.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 30.4,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 74.0,
+    "pitch_deg": 2.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 30.4,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 164.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 34.6,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 111.0,
+    "pitch_deg": -1.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 34.6,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 201.0,
+    "pitch_deg": 2.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 38.8,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 238.0,
+    "pitch_deg": -1.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 43.0,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 185.0,
+    "pitch_deg": -2.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 47.2,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 222.0,
+    "pitch_deg": 0.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 47.2,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 312.0,
+    "pitch_deg": -2.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 51.400000000000006,
+    "y": 26.0,
+    "height_m": 0,
+    "heading_deg": 259.0,
+    "pitch_deg": 2.0,
+    "roll_deg": -2.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "mussel pile",
+    "stand": "as placed",
+    "x": 51.400000000000006,
+    "y": 29.4,
+    "height_m": 0,
+    "heading_deg": 349.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 60.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "fallen pile",
+    "stand": "as placed",
+    "x": 44.6,
+    "y": 31.6,
+    "height_m": 0,
+    "heading_deg": 72.0,
+    "pitch_deg": 2.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 20.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "ladder",
+    "stand": "settle",
+    "x": 33.4,
+    "y": 24.4,
+    "height_m": 0,
+    "heading_deg": 160.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 5.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 5.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "pier beam",
+    "stand": "settle",
+    "x": 38.6,
+    "y": 23.2,
+    "height_m": 0,
+    "heading_deg": 20.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 10.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 20.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "tyre",
+    "stand": "hang",
+    "x": 26.2,
+    "y": 31.3,
+    "height_m": 1.6,
+    "heading_deg": 90.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 90.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 12.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "tyre",
+    "stand": "hang",
+    "x": 34.6,
+    "y": 31.3,
+    "height_m": 1.3,
+    "heading_deg": 90.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 90.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 12.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "tyre",
+    "stand": "hang",
+    "x": 38.8,
+    "y": 31.3,
+    "height_m": 1.8,
+    "heading_deg": 95.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 90.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 12.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "bicycle",
+    "stand": "settle",
+    "x": 29.7,
+    "y": 34.2,
+    "height_m": 0,
+    "heading_deg": 20.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 30.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 8.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "anchor",
+    "stand": "settle",
+    "x": 48.2,
+    "y": 36.5,
+    "height_m": 0,
+    "heading_deg": 300.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 30.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "barrel",
+    "stand": "settle",
+    "x": 52.6,
+    "y": 25.0,
+    "height_m": 0,
+    "heading_deg": 0.0,
+    "pitch_deg": 75.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0,
+    "came_by": "fell off"
+   }
+  ],
+  "heaps": [
+   {
+    "look": "tyre",
+    "x": 40.6,
+    "y": 32.4,
+    "radius": 1.6,
+    "count": 4,
+    "smallest": 0.9,
+    "largest": 1.1,
+    "buried": -1,
+    "growth": -1,
+    "years": 12.0,
+    "came_by": "fell off"
+   },
+   {
+    "look": "crab pot",
+    "x": 24.6,
+    "y": 36.6,
+    "radius": 1.2,
+    "count": 3,
+    "smallest": 0.9,
+    "largest": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 3.0,
+    "came_by": "fell off"
+   }
+  ]
+ }
+}

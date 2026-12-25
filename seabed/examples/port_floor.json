@@ -1,0 +1,221 @@
+{
+ "words": "the floor of a port basin at the foot of a stone slope, six metres deep: flat silt, kelp and bladderwrack in clumps along the slope, boulders between them, and a sunken pallet",
+ "recipe": {
+  "detail": 3,
+  "name": "Port basin at the foot of a stone slope",
+  "story": "Ships keep the middle of the basin bare and flat. Along the wall the stones of the slope carry kelp, and pieces of it have rolled out onto the silt.",
+  "asked": [
+   {
+    "words": "kelp",
+    "look": "kelp",
+    "how_many": 1
+   },
+   {
+    "words": "bladderwrack",
+    "look": "bladderwrack",
+    "how_many": 1
+   },
+   {
+    "words": "boulders",
+    "look": "rocks",
+    "how_many": 1
+   },
+   {
+    "words": "a sunken pallet",
+    "look": "pallet",
+    "how_many": 1
+   }
+  ],
+  "place": {
+   "kind": "harbour",
+   "grain_mm": 0.05,
+   "waves_m": 0.12,
+   "waves_s": 1.6,
+   "waves_toward_deg": 200,
+   "sight_m": 5.5,
+   "salt_psu": 14,
+   "silting_cm_year": 0.2
+  },
+  "current": {
+   "toward_deg": 160,
+   "speed_m_s": 0.05
+  },
+  "water_depth_m": 5.6,
+  "bed": {
+   "kind": "silt",
+   "echo_db": -20,
+   "stones_db": 1.6,
+   "patchy_db": -1,
+   "colour": "#83796a"
+  },
+  "relief": {
+   "slope_m": 3.2,
+   "down_toward_deg": 235,
+   "hills_m": 0.4,
+   "hills_length_m": 16,
+   "natural_cm": -1,
+   "rough_cm": 0,
+   "rough_length_m": 1,
+   "slope_over_m": 14
+  },
+  "ripples": [],
+  "mounds": [],
+  "channels": [],
+  "scars": [],
+  "patches": [
+   {
+    "x": 56,
+    "y": 42,
+    "radius": 24,
+    "kind": "kelp",
+    "cover": 0.36,
+    "tall_m": -1
+   },
+   {
+    "x": 50,
+    "y": 36,
+    "radius": 26,
+    "kind": "bladderwrack",
+    "cover": 0.34,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 30,
+    "radius": 0,
+    "kind": "kelp",
+    "cover": 0.1,
+    "tall_m": -1
+   },
+   {
+    "x": 56,
+    "y": 40,
+    "radius": 20,
+    "kind": "turf",
+    "cover": 0.4,
+    "tall_m": -1
+   },
+   {
+    "x": 60,
+    "y": 46,
+    "radius": 14,
+    "kind": "rock",
+    "cover": 0.35,
+    "tall_m": 0
+   },
+   {
+    "x": 40,
+    "y": 24,
+    "radius": 12,
+    "kind": "mussels",
+    "cover": 0.25,
+    "tall_m": 0
+   },
+   {
+    "x": 24,
+    "y": 18,
+    "radius": 10,
+    "kind": "shells",
+    "cover": 0.3,
+    "tall_m": 0
+   }
+  ],
+  "rocks": [
+   {
+    "x": 60,
+    "y": 46,
+    "radius": 16,
+    "per_100_m2": 60,
+    "small_m": 0.2,
+    "large_m": 1.6
+   },
+   {
+    "x": 46,
+    "y": 34,
+    "radius": 18,
+    "per_100_m2": 9,
+    "small_m": 0.15,
+    "large_m": 1.1
+   }
+  ],
+  "lines": [],
+  "designs": [],
+  "things": [
+   {
+    "look": "pallet",
+    "came_by": "thrown in",
+    "years": 2,
+    "stand": "settle",
+    "x": 38,
+    "y": 28,
+    "height_m": 0,
+    "heading_deg": 20,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "tyre",
+    "came_by": "thrown in",
+    "years": 10,
+    "stand": "settle",
+    "x": 45,
+    "y": 26,
+    "height_m": 0,
+    "heading_deg": 100,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "traffic cone",
+    "came_by": "thrown in",
+    "years": 5,
+    "stand": "settle",
+    "x": 34,
+    "y": 33,
+    "height_m": 0,
+    "heading_deg": 40,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "chain",
+    "came_by": "lost from a boat",
+    "years": 9,
+    "stand": "settle",
+    "x": 50,
+    "y": 30,
+    "height_m": 0,
+    "heading_deg": 70,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "heaps": [
+   {
+    "look": "bottle",
+    "came_by": "thrown in",
+    "years": 5,
+    "x": 44,
+    "y": 30,
+    "radius": 12,
+    "count": 6,
+    "smallest": 1,
+    "largest": 1.2,
+    "buried": -1,
+    "growth": -1
+   }
+  ]
+ }
+}

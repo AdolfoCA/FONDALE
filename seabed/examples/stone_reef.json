@@ -1,0 +1,238 @@
+{
+ "words": "a stone reef on a steep slope, boulders of every size overgrown with kelp and string weed, sand between them, and a lost anchor with its chain",
+ "recipe": {
+  "detail": 3,
+  "name": "Stone reef on a steep slope",
+  "story": "Glacial boulders on the side of a fjord. Everything that catches light is covered by weed, and an anchor that caught between the stones was never recovered.",
+  "asked": [
+   {
+    "words": "boulders of every size",
+    "look": "rocks",
+    "how_many": 1
+   },
+   {
+    "words": "kelp",
+    "look": "kelp",
+    "how_many": 1
+   },
+   {
+    "words": "string weed",
+    "look": "string weed",
+    "how_many": 1
+   },
+   {
+    "words": "a lost anchor",
+    "look": "anchor",
+    "how_many": 1
+   },
+   {
+    "words": "its chain",
+    "look": "chain",
+    "how_many": 1
+   }
+  ],
+  "place": {
+   "kind": "fjord",
+   "grain_mm": 0.5,
+   "waves_m": 0.3,
+   "waves_s": 2.5,
+   "waves_toward_deg": 120,
+   "sight_m": 4.8,
+   "salt_psu": 16,
+   "silting_cm_year": 0.1
+  },
+  "current": {
+   "toward_deg": 90,
+   "speed_m_s": 0.15
+  },
+  "water_depth_m": 4.8,
+  "bed": {
+   "kind": "sand",
+   "echo_db": -16,
+   "stones_db": 2.5,
+   "patchy_db": -1,
+   "colour": "#8f8468"
+  },
+  "relief": {
+   "slope_m": 4.6,
+   "down_toward_deg": 310,
+   "hills_m": 0.7,
+   "hills_length_m": 15,
+   "natural_cm": -1,
+   "rough_cm": 0,
+   "rough_length_m": 1,
+   "slope_over_m": 26
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 44,
+    "y": 24,
+    "radius": 6,
+    "height_m": 0.9
+   },
+   {
+    "x": 30,
+    "y": 34,
+    "radius": 5,
+    "height_m": 0.7
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "radius": 6,
+    "height_m": 0.8
+   },
+   {
+    "x": 37,
+    "y": 16,
+    "radius": 4,
+    "height_m": -0.5
+   }
+  ],
+  "channels": [],
+  "scars": [],
+  "patches": [
+   {
+    "x": 44,
+    "y": 24,
+    "radius": 18,
+    "kind": "kelp",
+    "cover": 0.55,
+    "tall_m": -1
+   },
+   {
+    "x": 54,
+    "y": 38,
+    "radius": 14,
+    "kind": "kelp",
+    "cover": 0.45,
+    "tall_m": -1
+   },
+   {
+    "x": 34,
+    "y": 32,
+    "radius": 20,
+    "kind": "bladderwrack",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 28,
+    "radius": 26,
+    "kind": "turf",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 36,
+    "y": 28,
+    "radius": 18,
+    "kind": "string weed",
+    "cover": 0.4,
+    "tall_m": -1
+   },
+   {
+    "x": 52,
+    "y": 16,
+    "radius": 12,
+    "kind": "gravel",
+    "cover": 0.6,
+    "tall_m": 0
+   },
+   {
+    "x": 24,
+    "y": 24,
+    "radius": 9,
+    "kind": "shells",
+    "cover": 0.35,
+    "tall_m": 0
+   }
+  ],
+  "rocks": [
+   {
+    "x": 44,
+    "y": 24,
+    "radius": 14,
+    "cover": 0.42,
+    "small_m": 0.2,
+    "large_m": 1.9
+   },
+   {
+    "x": 30,
+    "y": 34,
+    "radius": 12,
+    "cover": 0.35,
+    "small_m": 0.18,
+    "large_m": 1.4
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "radius": 13,
+    "cover": 0.45,
+    "small_m": 0.2,
+    "large_m": 2.0
+   },
+   {
+    "x": 40,
+    "y": 28,
+    "radius": 34,
+    "cover": 0.12,
+    "small_m": 0.2,
+    "large_m": 1.0
+   }
+  ],
+  "lines": [],
+  "designs": [],
+  "things": [
+   {
+    "look": "anchor",
+    "came_by": "lost from a boat",
+    "years": 15,
+    "stand": "settle",
+    "x": 38,
+    "y": 26,
+    "height_m": 0,
+    "heading_deg": 60,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1.2,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "chain",
+    "came_by": "lost from a boat",
+    "years": 15,
+    "stand": "settle",
+    "x": 40.5,
+    "y": 27.5,
+    "height_m": 0,
+    "heading_deg": 40,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1.1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "crab pot",
+    "came_by": "lost from a boat",
+    "years": 4,
+    "stand": "settle",
+    "x": 33,
+    "y": 22,
+    "height_m": 0,
+    "heading_deg": 10,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "heaps": []
+ }
+}

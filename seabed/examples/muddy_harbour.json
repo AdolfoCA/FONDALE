@@ -1,0 +1,563 @@
+{
+ "words": "a muddy harbour with a sunken rowing boat and a pile of old tyres",
+ "recipe": {
+  "detail": 3,
+  "name": "Harbour with a sunken rowing boat",
+  "story": "A rowing boat sank six years ago off a muddy quay, beside a heap of old tyre fenders. Anchors have scored the mud, and people have thrown things in.",
+  "asked": [
+   {
+    "words": "sunken rowing boat",
+    "look": "rowing boat",
+    "how_many": 1.0
+   },
+   {
+    "words": "a pile of old tyres",
+    "look": "tyre",
+    "how_many": 8.0
+   }
+  ],
+  "place": {
+   "waves_toward_deg": 20.0,
+   "silting_cm_year": 0.8,
+   "kind": "harbour",
+   "grain_mm": 0.01,
+   "waves_m": 0.1,
+   "waves_s": 2.0,
+   "sight_m": 3.8,
+   "salt_psu": 12.0
+  },
+  "current": {
+   "toward_deg": 20.0,
+   "speed_m_s": 0.2
+  },
+  "water_depth_m": 4.2,
+  "bed": {
+   "kind": "mud",
+   "echo_db": -21.0,
+   "stones_db": 1.4,
+   "colour": "#665c4b",
+   "patchy_db": -1
+  },
+  "relief": {
+   "slope_m": 0.6,
+   "down_toward_deg": 250.0,
+   "hills_m": 0.3,
+   "hills_length_m": 16.0,
+   "rough_cm": 0,
+   "rough_length_m": 0.7,
+   "natural_cm": -1
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 47.0,
+    "y": 33.0,
+    "radius": 4.0,
+    "height_m": 0.18
+   },
+   {
+    "x": 30.0,
+    "y": 27.5,
+    "radius": 3.0,
+    "height_m": -0.22
+   }
+  ],
+  "channels": [],
+  "scars": [
+   {
+    "x": 38.0,
+    "y": 26.0,
+    "radius": 22.0,
+    "count": 11.0,
+    "length_m": 16.0,
+    "width_m": 0.32,
+    "depth_cm": 9.0,
+    "heading_deg": 20.0,
+    "spread_deg": 35.0,
+    "cause": "anchor",
+    "years": 5.0
+   }
+  ],
+  "patches": [
+   {
+    "x": 24.0,
+    "y": 37.0,
+    "radius": 8.0,
+    "kind": "shells",
+    "cover": 0.4,
+    "tall_m": 0
+   },
+   {
+    "x": 57.0,
+    "y": 15.0,
+    "radius": 6.0,
+    "kind": "mussels",
+    "cover": 0.45,
+    "tall_m": 0
+   },
+   {
+    "x": 44.0,
+    "y": 16.0,
+    "radius": 9.0,
+    "kind": "silt",
+    "cover": 0.6,
+    "tall_m": 0
+   },
+   {
+    "x": 42,
+    "y": 30,
+    "radius": 26,
+    "kind": "bladderwrack",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 34,
+    "y": 26,
+    "radius": 20,
+    "kind": "string weed",
+    "cover": 0.35,
+    "tall_m": -1
+   },
+   {
+    "x": 54,
+    "y": 20,
+    "radius": 18,
+    "kind": "kelp",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 28,
+    "radius": 34,
+    "kind": "turf",
+    "cover": 0.45,
+    "tall_m": -1
+   }
+  ],
+  "rocks": [
+   {
+    "x": 58.0,
+    "y": 14.0,
+    "radius": 6.0,
+    "per_100_m2": 22.0,
+    "small_m": 0.15,
+    "large_m": 0.8
+   },
+   {
+    "x": 20.0,
+    "y": 14.0,
+    "radius": 5.0,
+    "per_100_m2": 12.0,
+    "small_m": 0.12,
+    "large_m": 0.5
+   },
+   {
+    "x": 42,
+    "y": 28,
+    "radius": 30,
+    "per_100_m2": 16.0,
+    "small_m": 0.12,
+    "large_m": 0.8
+   }
+  ],
+  "lines": [
+   {
+    "name": "old mooring rope",
+    "stuff": "rope",
+    "diameter_m": 0.04,
+    "points": [
+     [
+      36.0,
+      31.0
+     ],
+     [
+      33.5,
+      33.2
+     ],
+     [
+      31.5,
+      33.0
+     ],
+     [
+      30.0,
+      35.0
+     ],
+     [
+      27.0,
+      35.4
+     ],
+     [
+      25.0,
+      37.5
+     ]
+    ],
+    "buried": -1,
+    "growth": -1,
+    "years": 5.0
+   }
+  ],
+  "designs": [
+   {
+    "name": "mooring chain",
+    "stuff": "rust",
+    "parts": [
+     {
+      "shape": "box",
+      "size": [
+       0.9,
+       0.9,
+       0.45
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.225
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "concrete"
+     },
+     {
+      "shape": "tube",
+      "size": [
+       0.06,
+       0,
+       0
+      ],
+      "at": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [
+       [
+        0.0,
+        0.0,
+        0.4
+       ],
+       [
+        0.05,
+        0.02,
+        1.4
+       ],
+       [
+        0.12,
+        0.03,
+        2.4
+       ],
+       [
+        0.15,
+        0.03,
+        3.7
+       ]
+      ],
+      "stuff": ""
+     },
+     {
+      "shape": "ball",
+      "size": [
+       0.5,
+       0.5,
+       0.5
+      ],
+      "at": [
+       0.16,
+       0.03,
+       3.8
+      ],
+      "turn": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "wall": 0,
+      "open": "none",
+      "points": [],
+      "stuff": "plastic"
+     }
+    ],
+    "kg": 80.0,
+    "metal_mm": 20.0
+   }
+  ],
+  "things": [
+   {
+    "look": "rowing boat",
+    "stand": "as placed",
+    "x": 38.0,
+    "y": 29.0,
+    "height_m": 0,
+    "heading_deg": 35.0,
+    "pitch_deg": 5.0,
+    "roll_deg": 20.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 6.0,
+    "came_by": "sank"
+   },
+   {
+    "look": "bicycle",
+    "stand": "settle",
+    "x": 42.2,
+    "y": 25.4,
+    "height_m": 0,
+    "heading_deg": 70.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 25.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 7.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "shopping trolley",
+    "stand": "settle",
+    "x": 33.2,
+    "y": 22.6,
+    "height_m": 0,
+    "heading_deg": 130.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 70.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 5.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "barrel",
+    "stand": "settle",
+    "x": 46.5,
+    "y": 30.4,
+    "height_m": 0,
+    "heading_deg": 20.0,
+    "pitch_deg": 85.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 3.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "barrel",
+    "stand": "settle",
+    "x": 27.5,
+    "y": 19.8,
+    "height_m": 0,
+    "heading_deg": 80.0,
+    "pitch_deg": 80.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 8.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "mooring chain",
+    "stand": "as placed",
+    "x": 50.5,
+    "y": 23.5,
+    "height_m": 0,
+    "heading_deg": 0.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 20.0,
+    "came_by": "built or laid"
+   },
+   {
+    "look": "anchor",
+    "stand": "settle",
+    "x": 24.8,
+    "y": 31.2,
+    "height_m": 0,
+    "heading_deg": 200.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 35.0,
+    "came_by": "lost from a boat"
+   },
+   {
+    "look": "crab pot",
+    "stand": "settle",
+    "x": 44.6,
+    "y": 36.8,
+    "height_m": 0,
+    "heading_deg": 15.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 2.0,
+    "came_by": "lost from a boat"
+   },
+   {
+    "look": "pallet",
+    "stand": "settle",
+    "x": 36.4,
+    "y": 15.6,
+    "height_m": 0,
+    "heading_deg": 40.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 3.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "pipe",
+    "stand": "settle",
+    "x": 55.5,
+    "y": 29.5,
+    "height_m": 0,
+    "heading_deg": 100.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 30.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "ROV",
+    "stand": "settle",
+    "x": 30.6,
+    "y": 40.3,
+    "height_m": 0,
+    "heading_deg": 60.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 0.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 0.3,
+    "came_by": "lost from a boat"
+   },
+   {
+    "look": "electric scooter",
+    "stand": "settle",
+    "x": 43.6,
+    "y": 29.2,
+    "height_m": 0,
+    "heading_deg": 250.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 80.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 2.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "traffic cone",
+    "stand": "settle",
+    "x": 33.8,
+    "y": 27.8,
+    "height_m": 0,
+    "heading_deg": 10.0,
+    "pitch_deg": 0.0,
+    "roll_deg": 90.0,
+    "scale": 1.0,
+    "buried": -1,
+    "growth": -1,
+    "years": 4.0,
+    "came_by": "thrown in"
+   }
+  ],
+  "heaps": [
+   {
+    "look": "tyre",
+    "x": 34.4,
+    "y": 33.4,
+    "radius": 0.75,
+    "count": 9,
+    "smallest": 0.85,
+    "largest": 1.2,
+    "buried": -1,
+    "growth": -1,
+    "years": 12.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "tyre",
+    "x": 45.0,
+    "y": 27.0,
+    "radius": 13.0,
+    "count": 7,
+    "smallest": 0.85,
+    "largest": 1.15,
+    "buried": -1,
+    "growth": -1,
+    "years": 12.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "bottle",
+    "x": 36.0,
+    "y": 26.0,
+    "radius": 7.0,
+    "count": 12,
+    "smallest": 0.9,
+    "largest": 1.2,
+    "buried": -1,
+    "growth": -1,
+    "years": 5.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "brick",
+    "x": 41.5,
+    "y": 33.0,
+    "radius": 5.0,
+    "count": 14,
+    "smallest": 0.9,
+    "largest": 1.1,
+    "buried": -1,
+    "growth": -1,
+    "years": 3.0,
+    "came_by": "thrown in"
+   },
+   {
+    "look": "plank",
+    "x": 38.5,
+    "y": 26.2,
+    "radius": 3.0,
+    "count": 4,
+    "smallest": 0.6,
+    "largest": 1.1,
+    "buried": -1,
+    "growth": -1,
+    "years": 2.0,
+    "came_by": "fell off"
+   }
+  ]
+ }
+}

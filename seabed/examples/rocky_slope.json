@@ -1,0 +1,218 @@
+{
+ "words": "the stony slope under a breakwater, rocks of all sizes that rolled down from the wall, algae on the stones, sand and mussels between them, and a length of old chain",
+ "recipe": {
+  "detail": 3,
+  "name": "Rocks under a breakwater",
+  "story": "The wall above was built with stones from a quarry. Storms have rolled hundreds of them down the slope, and weed holds on where the light is good.",
+  "asked": [
+   {
+    "words": "rocks of all sizes",
+    "look": "rocks",
+    "how_many": 1
+   },
+   {
+    "words": "algae on the stones",
+    "look": "bladderwrack",
+    "how_many": 1
+   },
+   {
+    "words": "mussels",
+    "look": "mussels",
+    "how_many": 1
+   },
+   {
+    "words": "a length of old chain",
+    "look": "chain",
+    "how_many": 1
+   }
+  ],
+  "place": {
+   "kind": "marina",
+   "grain_mm": 0.35,
+   "waves_m": 0.3,
+   "waves_s": 2.6,
+   "waves_toward_deg": 120,
+   "sight_m": 6.5,
+   "salt_psu": 14,
+   "silting_cm_year": 0.1
+  },
+  "current": {
+   "toward_deg": 90,
+   "speed_m_s": 0.15
+  },
+  "water_depth_m": 4.6,
+  "bed": {
+   "kind": "sand",
+   "echo_db": -16,
+   "stones_db": 3.5,
+   "patchy_db": -1,
+   "colour": "#94896c"
+  },
+  "relief": {
+   "slope_m": 5.0,
+   "down_toward_deg": 205,
+   "hills_m": 0.5,
+   "hills_length_m": 14,
+   "natural_cm": -1,
+   "rough_cm": 0,
+   "rough_length_m": 1,
+   "slope_over_m": 26
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 46,
+    "y": 34,
+    "radius": 5,
+    "height_m": 0.7
+   },
+   {
+    "x": 30,
+    "y": 30,
+    "radius": 4,
+    "height_m": 0.5
+   },
+   {
+    "x": 58,
+    "y": 26,
+    "radius": 5,
+    "height_m": 0.5
+   },
+   {
+    "x": 38,
+    "y": 20,
+    "radius": 4,
+    "height_m": -0.4
+   }
+  ],
+  "channels": [],
+  "scars": [],
+  "patches": [
+   {
+    "x": 42,
+    "y": 36,
+    "radius": 22,
+    "kind": "turf",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 38,
+    "radius": 20,
+    "kind": "bladderwrack",
+    "cover": 0.28,
+    "tall_m": -1
+   },
+   {
+    "x": 54,
+    "y": 34,
+    "radius": 14,
+    "kind": "bladderwrack",
+    "cover": 0.35,
+    "tall_m": -1
+   },
+   {
+    "x": 36,
+    "y": 28,
+    "radius": 18,
+    "kind": "string weed",
+    "cover": 0.2,
+    "tall_m": -1
+   },
+   {
+    "x": 44,
+    "y": 26,
+    "radius": 12,
+    "kind": "mussels",
+    "cover": 0.3,
+    "tall_m": 0
+   },
+   {
+    "x": 26,
+    "y": 22,
+    "radius": 9,
+    "kind": "shells",
+    "cover": 0.35,
+    "tall_m": 0
+   },
+   {
+    "x": 58,
+    "y": 18,
+    "radius": 11,
+    "kind": "gravel",
+    "cover": 0.5,
+    "tall_m": 0
+   }
+  ],
+  "rocks": [
+   {
+    "x": 44,
+    "y": 38,
+    "radius": 17,
+    "cover": 0.5,
+    "small_m": 0.3,
+    "large_m": 2.4
+   },
+   {
+    "x": 37,
+    "y": 27,
+    "radius": 18,
+    "cover": 0.25,
+    "small_m": 0.2,
+    "large_m": 1.5
+   },
+   {
+    "x": 52,
+    "y": 24,
+    "radius": 15,
+    "cover": 0.12,
+    "small_m": 0.15,
+    "large_m": 1.1
+   },
+   {
+    "x": 38,
+    "y": 28,
+    "radius": 38,
+    "cover": 0.02,
+    "small_m": 0.1,
+    "large_m": 0.6
+   }
+  ],
+  "lines": [],
+  "designs": [],
+  "things": [
+   {
+    "look": "chain",
+    "came_by": "lost from a boat",
+    "years": 12,
+    "stand": "settle",
+    "x": 41,
+    "y": 30,
+    "height_m": 0,
+    "heading_deg": 35,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1.2,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "tyre",
+    "came_by": "thrown in",
+    "years": 8,
+    "stand": "settle",
+    "x": 36.5,
+    "y": 26,
+    "height_m": 0,
+    "heading_deg": 10,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "heaps": []
+ }
+}

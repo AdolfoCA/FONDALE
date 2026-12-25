@@ -1,0 +1,17 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+fondale/libsw_*
+Fondale.app
+Fondale_Linux
+Fondale_Windows
+unity/Library
+unity/Temp
+unity/Logs
+unity/obj
+missions/*.mcap
+trial
+trial_guidelines
+docker/fondale.env
+docker/anthropic_api_key

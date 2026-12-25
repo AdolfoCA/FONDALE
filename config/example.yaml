@@ -1,0 +1,60 @@
+# Fondale: one file for a whole run.
+#   python3 -m fondale launch config/example.yaml            sails it and sends everything into ROS 2
+#   python3 -m fondale launch config/example.yaml --check    only says what it would do
+#   python3 -m fondale launch config/example.yaml --gui      the app in the browser, with these ROS 2 settings
+# Every key can be left out; then it has the value written here.
+
+name: example
+
+seabed:
+  # Exactly one of the two.
+  folder: worlds/harbour_with_a_sunken_rowing_boat   # a seabed that is already built
+  # words: "a muddy harbour, 4 m deep, with a sunken rowing boat, two tyres and a cable across it"   # seabed generation from a sentence: needs Claude and Blender. What you can write: seabed/WHAT_TO_WRITE.md
+  detail: 2                      # only with words: 1 sketch, 2 normal, 3 rich, 4 full
+  model: claude-opus-5-6         # only with words: who designs it
+
+path:
+  points: [[24, 29], [51, 29], [47, 44], [38, 46], [38, 13], [26, 16]]   # metres east and north, at least two
+  speed: 1.2                     # m/s
+  still: 10                      # seconds at rest before it moves, so that a gyro bias can be measured
+
+vehicle:
+  kind: usv                      # usv (at the surface) or auv (dives)
+  over: 3.0                      # auv: metres over the seabed
+  waves: 0.05                    # height of the waves in metres
+
+sonar:
+  type: blueview900              # python3 -m fondale sonars   lists all of them
+  ping_rate: 10                  # pings a second
+  range_max: 12                  # metres; range_min, tilt, beams, ranges and bits can be given too
+  settings: {}                   # what can be turned on this sonar, for instance {gain: 6}. ros2 param list /fondale shows the names
+
+water: 0.3                       # 0 clear to 1 very murky
+seed: 3                          # another number gives other waves and other noise
+
+ros2:
+  domain_id: 0                   # ROS_DOMAIN_ID, 0 to 232. Your own nodes need the same number
+  namespace: ""                  # for instance /otter: then the topics are /otter/blueview_message_polar and so on
+  rmw: ""                        # rmw_fastrtps_cpp or rmw_cyclonedds_cpp; empty: the one of this computer
+  localhost_only: false          # true: nothing leaves this computer
+  interface: ""                  # only this network interface, for instance eth0; empty: all
+  time_factor: 1.0               # 1 real time, 2 twice as fast, 0 as fast as this computer can
+  imu_rate: 100                  # Hz, at most 100
+  pose_rate: 10                  # Hz, at most 100
+  picture: true                  # the sonar picture as the app shows it, as sensor_msgs/Image
+  clock: true                    # /clock, for nodes with use_sim_time
+  reliability: reliable          # or best_effort
+  depth: 10                      # how many messages a slow listener may be behind
+  wait_for_start: false          # true: it waits for the service /fondale/start
+  steer: false                   # true: the vehicle follows /cmd_vel and not the path
+  topics:
+    sonar: /blueview_message_polar     # marine_acoustic_msgs/ProjectedSonarImage
+    imu: /ouster/imu                   # sensor_msgs/Imu
+    pose: /ground_truth/odom           # nav_msgs/Odometry, the true pose, to score yourself
+    depth: /depth                      # std_msgs/Float64, only from an AUV
+    picture: /fondale/picture          # sensor_msgs/Image
+
+run:
+  gui: false                     # true: the app in the browser at http://localhost:8765
+  port: 8765
+  bag: ""                        # a file name: write the run as a ROS 2 bag and stop, without ROS 2

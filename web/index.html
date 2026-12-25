@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Fondale</title>
+<meta name="claude:search" content="Fondale, a simulator for forward-looking sonar, in three tabs. Plan: choose a seabed built in Blender and one of 44 sonars, and draw a path. Mission: a small boat or an AUV sails it over sunken things while the sonar picture is computed live. Results: how far the robot was from where it believed it was, what it found, and the map it drew. Dark, like the screen on a survey boat.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:dark;--ink:#e9f0f1;--soft:#a5bbc0;--sand:#ffd69e;--go:#e28a34;--side:#0c181e;--top:#081116;--field:#162830;--edge:#304e58;--button:#20363f}
+*{box-sizing:border-box;min-width:0}[hidden],body:not(.local) .own,.local .away{display:none!important}html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;background:var(--top);color:var(--ink);font:17px/1.4 Inter,"Segoe UI",Roboto,Ubuntu,"Noto Sans",system-ui,sans-serif;overflow:hidden}
+button,select,textarea,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+button{border:0;border-radius:8px;background:var(--button);padding:10px 14px;min-height:44px;cursor:pointer}button:hover{background:#2e4a55}button:disabled{opacity:.45;cursor:default}
+.main{background:var(--go);color:#180e06;font-weight:700}.main:hover{background:#f4a04a}.go{font-size:21px;min-height:58px;width:100%;margin-top:14px;flex:none}
+select,textarea{width:100%;background:var(--field);border:1px solid var(--edge);border-radius:8px;padding:9px 12px;min-height:44px;text-overflow:ellipsis}textarea{min-height:92px;resize:vertical;display:block}
+input[type=range]{flex:1;accent-color:var(--sand);height:30px;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:stretch;height:72px;flex:none;padding:0 24px}header h1{font-size:31px;margin:0 34px 0 0;align-self:center;color:var(--sand);font-weight:700;letter-spacing:-.3px}
+header button{background:none;border-radius:0;padding:0 28px;font-size:21px;color:#96aeb4;border-block:4px solid transparent}header button:hover{background:#102027}header [aria-selected=true]{color:#fff;font-weight:700;border-bottom-color:var(--go)}#name{margin:0 0 0 auto;align-self:center;color:#96aeb4;text-align:right}
+main{flex:1;min-height:0;display:flex}.side{width:400px;flex:none;background:var(--side);padding:6px 20px 20px 22px;display:flex;flex-direction:column}.list{flex:1;overflow-y:auto;padding:0 2px 8px;margin:0 -2px;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}
+h2{font-size:21px;margin:20px 0 8px}.row{display:flex;align-items:center;gap:8px;margin-top:9px}.row>label,.what{width:112px;flex:none;font-size:16px}.value{width:88px;text-align:right;flex:none;font-size:16px;font-variant-numeric:tabular-nums}.grow{flex:1}
+.small{font-size:15px;color:var(--soft);margin:7px 0 7px}.said{font-size:16px;color:var(--sand);margin:8px 0 0;overflow-wrap:anywhere}.said:empty{display:none}.bad{color:#ff8c78}.quiet{background:none!important;padding:0;color:#7abec8;margin-top:14px}.under{width:100%;margin-top:10px}#more select{margin-top:0}.pick{display:flex;gap:8px}.pick button{flex:1;padding:8px 10px;line-height:1.25}.pick small{display:block;font-size:13px;color:var(--soft)}.pick [aria-pressed=true]{background:#3a7a86}.pick [aria-pressed=true] small{color:#d8e8ea}#dive{width:100%;height:132px;display:block;margin-top:10px;border-radius:8px;background:var(--field);touch-action:none;cursor:ns-resize}
+#view{flex:1;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;background:#12454f}#sea{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;outline-offset:-3px}
+#tags{position:absolute;inset:0;pointer-events:none}#tags span{position:absolute;left:0;top:0;font-size:16px;padding:2px 9px;background:rgba(8,18,23,.78);color:var(--sand);border-radius:6px;white-space:nowrap}
+#hear{position:relative;align-self:flex-end;width:min(600px,46%);margin:18px;padding:12px;background:rgba(8,18,23,.84);border-radius:12px;pointer-events:none}#fan{width:100%;aspect-ratio:1.63;display:block}#hear p{margin:8px 0 0}#hear .row{margin-top:4px}#hear .row p{margin:0}#turn,#knobs{pointer-events:auto}#turn{padding:6px 12px;font-size:15px}#turn[aria-expanded=true]{background:#3a7a86}#knobs{max-height:min(330px,36dvh);overflow-y:auto;margin-top:8px;padding-right:6px;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}#knobs .small{margin:0 0 4px}#knobs button{padding:6px 12px;font-size:15px}#knobs [aria-pressed=true]{background:#3a7a86}
+#bar{position:relative;display:flex;align-items:center;gap:8px;padding:13px 20px;background:rgba(8,18,23,.86)}#bar .main{font-size:21px;min-width:150px;margin-right:8px;white-space:nowrap}#bar [aria-pressed=true]{background:#3a7a86}#anew{white-space:nowrap;margin-right:8px}#time{margin:0 10px}#clock{width:128px;text-align:right;font-size:18px;font-variant-numeric:tabular-nums;flex:none}
+summary{color:#7abec8;cursor:pointer;margin-top:12px;min-height:30px}#guide ul{margin:6px 0;padding-left:18px}#guide p{margin:8px 0}#guide .try{margin:0;text-align:left;font-size:15px}#claudeForm>*{display:block;width:100%;margin-top:8px}#claudeKeepL input{width:auto;margin-right:6px}#rosPart{padding:0 18px 4px}#rosPart input[type=number],#rosPart input[type=text],#rosPart select{flex:1}#claudeSet{margin:0;font-size:15px}summary.bad{color:#ff8c78}#sense p{margin:8px 0}#sense ul{margin:6px 0;padding-left:18px}
+.number{font-size:46px;line-height:1.1;font-weight:700;margin:20px 0 0;font-variant-numeric:tabular-nums}#good{color:#ffb25c;font-size:64px}#legend{position:relative;margin-top:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;padding:12px 16px;background:rgba(8,18,23,.86);font-size:15px}#legend span::before{content:"";display:inline-block;width:26px;height:6px;border-radius:3px;margin-right:9px;vertical-align:3px;background:var(--c)}#wait{position:absolute;inset:0;display:grid;place-items:center;font-size:21px;background:#12454f;text-align:center;padding:24px}
+@media (max-width:820px){
+  header{height:54px;padding:0 12px}header h1{font-size:22px;margin-right:auto}header button{padding:0 12px;font-size:17px}#name{display:none}main{flex-direction:column}#view{order:-1;flex:none;height:44%}main.sail #view{flex:1;height:auto}.side{width:auto;flex:1;min-height:0;padding:0 16px 14px}h2{margin-top:14px}.go{margin-top:10px;min-height:52px}
+  #hear{align-self:stretch;width:auto;margin:auto 10px 10px;padding:8px}#fan{max-height:38dvh}#knobs{max-height:26dvh}#bar{padding:10px 12px;gap:6px;flex-wrap:wrap}#time{order:9;flex-basis:100%}#bar .main{min-width:88px;font-size:17px;margin:0}#bar button{padding:8px 11px}#clock{width:auto;flex:1;font-size:15px}#time{margin:0}#tags span{font-size:14px}#good{font-size:52px}.number{font-size:36px;margin-top:12px}#legend{display:grid;grid-template-columns:1fr 1.2fr;gap:2px 8px;padding:6px 10px;font-size:13px}#legend span::before{width:16px;margin-right:6px}
+}
+</style>
+<header role="tablist"><h1>Fondale</h1><button role="tab" id="t0">Plan</button><button role="tab" id="t1">Mission</button><button role="tab" id="t2">Results</button><p id="name"></p></header>
+<main>
+<section class="side" id="plan">
+  <div class="list">
+    <h2>1. &nbsp;Seabed</h2>
+    <div class="own"><textarea id="words" aria-label="What the seabed should be" maxlength="4000">a muddy harbour with a sunken car and some bicycles</textarea>
+      <div class="row"><label for="detail">Detail</label><input type="range" id="detail" min="1" max="4" value="2"><span class="value" id="detailV">Normal</span></div>
+      <div class="row"><button class="grow" id="make">Make this seabed</button><button class="grow" id="stop">Stop</button></div>
+      <details id="guide"><summary>What can I write?</summary><div class="small"><p>One sentence about a seabed is enough. Seabed generation works best when it says four things:</p>
+        <ul><li><b>the ground:</b> mud, silt, sand, gravel, rock, eelgrass, mussels</li><li><b>the place:</b> harbour, marina, canal, pier, fjord, river mouth, bay, coast</li><li><b>the depth:</b> for instance 4 m. Fondale is made for 1 to 30 m</li><li><b>what lies there:</b> a wreck, a car, tyres, a cable, a pipe, an anchor, stones</li></ul>
+        <p>Try one:</p><p><button class="quiet try">a muddy harbour, 4 m deep, with a sunken rowing boat, two tyres and a cable across it</button></p><p><button class="quiet try">a sandy bay with ripples, eelgrass in patches and three big boulders</button></p><p><button class="quiet try">the foot of a quay wall with mussels, a lost anchor with its chain and a shopping trolley</button></p>
+        <p>If the words are not about a seabed, the seabed generation stops and says why. If only a part cannot be on a seabed, that part is left out and Fondale tells you.</p></div></details>
+      <p class="small">Claude: <span id="claudeNow"></span>. <button class="quiet" id="claudeSet">Change</button></p>
+      <div id="claudeForm" hidden><select id="claudeKind" aria-label="How Fondale reaches Claude"><option value="key">An API key from platform.claude.com</option><option value="subscription">My subscription, I am signed in with Claude Code here</option><option value="token">My subscription, with a token from: claude setup-token</option></select>
+        <input type="password" id="claudeSecret" aria-label="Key or token" autocomplete="off" spellcheck="false" placeholder="Paste it here"><label class="small" id="claudeKeepL"><input type="checkbox" id="claudeKeep"> keep it in this computer's store of passwords</label>
+        <button class="under" id="claudeSave">Use this</button><p class="small" id="claudeSaid"></p></div></div>
+    <p class="said" role="status"></p><p class="small own">or choose one:</p><select id="worlds" aria-label="Seabed"></select>
+    <details id="sense" hidden><summary></summary><div class="small"></div></details>
+    <p class="small away">Made in Blender. On your own computer Fondale also makes new ones from your words.</p>
+    <h2>2. &nbsp;Sonar</h2><select id="sonars" aria-label="Sonar"></select><button class="quiet" id="turnToo"></button>
+    <h2>3. &nbsp;Vehicle</h2><div class="pick"><button id="usv" aria-pressed="true">USV<small>at the surface</small></button><button id="auv" aria-pressed="false">AUV<small>dives, goes up and down</small></button></div>
+    <div id="diving" hidden><div class="row"><label for="over">Over the bed</label><input type="range" id="over" min="1" max="10" step=".1"><span class="value" id="overV"></span></div>
+      <canvas id="dive" tabindex="0" aria-label="The dive from the side. Left and right choose a point of the path, up and down change its depth."></canvas><p class="small">The dive from the side. Drag a point up or down to give it its own depth.</p><button class="quiet" id="level" hidden>Follow the bed again</button></div>
+    <h2>4. &nbsp;Path</h2><select id="paths" aria-label="Path"></select><p class="small">Click on the chart to add a point. Drag a point to move it, click it to take it away.</p>
+    <div class="row"><span class="grow" id="length"></span><button id="none">Clear</button></div>
+    <button class="quiet" id="open" aria-expanded="false" aria-controls="more">More settings</button>
+    <div id="more" hidden>
+      <div class="row"><label for="tilt">Looks down</label><input type="range" id="tilt" min="0" max="80"><span class="value" id="tiltV"></span></div>
+      <div class="row"><label for="range">Range</label><input type="range" id="range" step=".1"><span class="value" id="rangeV"></span></div>
+      <div class="row" id="boatOnly"><label for="height">Above the bed</label><input type="range" id="height" min="1" max="7.5" step=".1"><span class="value" id="heightV"></span></div>
+      <div class="row"><label for="water">Water</label><input type="range" id="water" min="0" max="1" step=".01"><span class="value" id="waterV"></span></div>
+      <div class="own"><p class="small">Who designs the seabed</p><select id="model" aria-label="Claude model"><option value="claude-opus-5-6">Opus 5.6, best</option><option value="claude-sonnet-5-6">Sonnet 5.6, half the price</option><option value="claude-haiku-5-5">Haiku 5.5, cheapest</option></select>
+        <button class="under" id="change">Change this seabed with my words</button><button class="under" id="edit">Edit this seabed in Blender</button><button class="under" id="again">Take over what I did in Blender</button></div>
+    </div>
+  </div>
+  <div class="own" id="rosPart"><details id="rosMore"><summary>ROS 2: <span id="rosNow"></span></summary>
+      <div class="row"><label for="rosDomain">Domain</label><input type="number" id="rosDomain" min="0" max="232" step="1"></div>
+      <div class="row"><label for="rosSpace">Namespace</label><input type="text" id="rosSpace" placeholder="/otter" spellcheck="false"></div>
+      <div class="row"><label for="rosPing">Sonar, Hz</label><input type="number" id="rosPing" min="0.1" max="50" step="0.1"></div>
+      <div class="row"><label for="rosImu">IMU, Hz</label><input type="number" id="rosImu" min="1" max="100" step="1"></div>
+      <div class="row"><label for="rosPose">Pose, Hz</label><input type="number" id="rosPose" min="1" max="100" step="1"></div>
+      <div class="row"><label for="rosTime">Time</label><select id="rosTime"><option value="1">real time</option><option value="0.5">half speed</option><option value="2">twice as fast</option><option value="0">as fast as it goes</option></select></div>
+      <div class="row"><label for="rosRmw">Middleware</label><select id="rosRmw"></select></div>
+      <div class="row"><label for="rosFace">Interface</label><input type="text" id="rosFace" placeholder="all, or eth0" spellcheck="false"></div>
+      <div class="row"><label for="rosLocal">Only this PC</label><input type="checkbox" id="rosLocal"></div>
+      <div class="row"><label for="rosSonar">Sonar topic</label><input type="text" id="rosSonar" spellcheck="false"></div>
+      <div class="row"><label for="rosImuT">IMU topic</label><input type="text" id="rosImuT" spellcheck="false"></div>
+      <div class="row"><label for="rosPoseT">Pose topic</label><input type="text" id="rosPoseT" spellcheck="false"></div>
+      <button class="under" id="rosSave">Save this plan as a config file</button></details>
+    <button class="under" id="rosGo">Start it in ROS 2</button><p class="said" role="status"></p></div>
+  <button class="main go" id="start">Start the mission</button>
+</section>
+<section class="side" id="results" hidden>
+  <div class="list">
+    <p class="number" id="good">-</p><p class="small">How far the robot was from where it believed it was, on average</p>
+    <p class="number" id="plain">-</p><p class="small">The same, if it never recognised a place</p>
+    <p class="number" id="places">-</p><p class="small">Places it recognised</p>
+    <h2>It found</h2><div id="found"></div>
+    <button class="under own" id="bag">Save as a ROS 2 bag</button><p class="said" role="status"></p>
+  </div>
+  <button class="main go" id="repeat">Sail again</button>
+</section>
+<section id="view">
+  <canvas id="sea" tabindex="0" aria-label="The seabed"></canvas><div id="tags"></div>
+  <div id="hear"><canvas id="fan" aria-label="What the sonar hears"></canvas><div class="row"><p class="small grow" id="above"></p><button id="turn" aria-expanded="false" aria-controls="knobs">Sonar settings</button></div><div id="knobs" hidden></div></div>
+  <div id="bar"><button class="main" id="run">Start</button><button id="anew" hidden>Start again</button><button data-k="0" aria-pressed="false">1x</button><button data-k="1" aria-pressed="true">4x</button><button data-k="2" aria-pressed="false">Fastest</button><input type="range" id="time" min="0" max="1" step=".001" value="0" aria-label="Time in the mission"><span id="clock"></span></div>
+  <div id="legend"><span style="--c:#fff">real path</span><span style="--c:#ffa03c">path it believed</span><span style="--c:#7896a5">without recognised places</span><span style="--c:#6ee1ff">recognised place</span></div>
+  <div id="wait">Opening the seabed</div>
+</section>
+</main>
+<script src="sea.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

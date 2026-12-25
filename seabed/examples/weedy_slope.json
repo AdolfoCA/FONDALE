@@ -1,0 +1,340 @@
+{
+ "words": "a shallow harbour mouth near Copenhagen: a stony slope covered in bladderwrack, kelp and string weed, eelgrass on the sand below, boulders of all sizes, and a small ROV parked on the bottom",
+ "recipe": {
+  "detail": 3,
+  "name": "Weedy slope at a harbour mouth",
+  "story": "The foot of a breakwater near Copenhagen. Stones from the wall have rolled down the slope, and in the light everything that lies still has been covered by weed.",
+  "asked": [
+   {
+    "words": "bladderwrack",
+    "look": "bladderwrack",
+    "how_many": 1
+   },
+   {
+    "words": "kelp",
+    "look": "kelp",
+    "how_many": 1
+   },
+   {
+    "words": "string weed",
+    "look": "string weed",
+    "how_many": 1
+   },
+   {
+    "words": "eelgrass on the sand below",
+    "look": "seagrass",
+    "how_many": 1
+   },
+   {
+    "words": "boulders of all sizes",
+    "look": "rocks",
+    "how_many": 1
+   },
+   {
+    "words": "a small ROV",
+    "look": "ROV",
+    "how_many": 1
+   }
+  ],
+  "place": {
+   "kind": "marina",
+   "grain_mm": 0.3,
+   "waves_m": 0.25,
+   "waves_s": 2.2,
+   "waves_toward_deg": 200,
+   "sight_m": 5.8,
+   "salt_psu": 14,
+   "silting_cm_year": 0.2
+  },
+  "current": {
+   "toward_deg": 160,
+   "speed_m_s": 0.12
+  },
+  "water_depth_m": 4.3,
+  "bed": {
+   "kind": "sand",
+   "echo_db": -17,
+   "stones_db": 2,
+   "patchy_db": -1,
+   "colour": "#9a8c6c"
+  },
+  "relief": {
+   "slope_m": 4.0,
+   "down_toward_deg": 235,
+   "hills_m": 0.35,
+   "hills_length_m": 14,
+   "natural_cm": -1,
+   "rough_cm": 0,
+   "rough_length_m": 1,
+   "slope_over_m": 22
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 52,
+    "y": 38,
+    "radius": 5,
+    "height_m": 0.5
+   },
+   {
+    "x": 29,
+    "y": 22,
+    "radius": 4,
+    "height_m": -0.35
+   },
+   {
+    "x": 43,
+    "y": 18,
+    "radius": 3.5,
+    "height_m": 0.3
+   }
+  ],
+  "channels": [],
+  "scars": [
+   {
+    "cause": "anchor",
+    "years": 2,
+    "x": 30,
+    "y": 24,
+    "radius": 14,
+    "count": 4,
+    "length_m": 9,
+    "width_m": 0.4,
+    "depth_cm": 4,
+    "heading_deg": 70,
+    "spread_deg": 60
+   }
+  ],
+  "patches": [
+   {
+    "x": 54,
+    "y": 40,
+    "radius": 17,
+    "kind": "bladderwrack",
+    "cover": 0.7,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 30,
+    "radius": 15,
+    "kind": "bladderwrack",
+    "cover": 0.5,
+    "tall_m": -1
+   },
+   {
+    "x": 46,
+    "y": 33,
+    "radius": 22,
+    "kind": "turf",
+    "cover": 0.55,
+    "tall_m": -1
+   },
+   {
+    "x": 48,
+    "y": 30,
+    "radius": 15,
+    "kind": "kelp",
+    "cover": 0.45,
+    "tall_m": -1
+   },
+   {
+    "x": 36,
+    "y": 24,
+    "radius": 12,
+    "kind": "kelp",
+    "cover": 0.35,
+    "tall_m": -1
+   },
+   {
+    "x": 44,
+    "y": 26,
+    "radius": 20,
+    "kind": "string weed",
+    "cover": 0.45,
+    "tall_m": -1
+   },
+   {
+    "x": 20,
+    "y": 16,
+    "radius": 17,
+    "kind": "seagrass",
+    "cover": 0.6,
+    "tall_m": -1
+   },
+   {
+    "x": 22,
+    "y": 40,
+    "radius": 12,
+    "kind": "seagrass",
+    "cover": 0.4,
+    "tall_m": -1
+   },
+   {
+    "x": 34,
+    "y": 36,
+    "radius": 7,
+    "kind": "shells",
+    "cover": 0.4,
+    "tall_m": 0
+   },
+   {
+    "x": 60,
+    "y": 26,
+    "radius": 9,
+    "kind": "gravel",
+    "cover": 0.6,
+    "tall_m": 0
+   }
+  ],
+  "rocks": [
+   {
+    "x": 52,
+    "y": 38,
+    "radius": 20,
+    "per_100_m2": 75,
+    "small_m": 0.12,
+    "large_m": 1.3
+   },
+   {
+    "x": 34,
+    "y": 26,
+    "radius": 18,
+    "per_100_m2": 22,
+    "small_m": 0.1,
+    "large_m": 0.7
+   },
+   {
+    "x": 66,
+    "y": 48,
+    "radius": 10,
+    "per_100_m2": 140,
+    "small_m": 0.2,
+    "large_m": 1.6
+   }
+  ],
+  "lines": [
+   {
+    "name": "old mooring rope",
+    "stuff": "rope",
+    "diameter_m": 0.03,
+    "points": [
+     [
+      47,
+      24
+     ],
+     [
+      43,
+      25.5
+     ],
+     [
+      40,
+      24
+     ],
+     [
+      36,
+      24.6
+     ],
+     [
+      33,
+      22
+     ]
+    ],
+    "years": 4,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "designs": [],
+  "things": [
+   {
+    "look": "ROV",
+    "came_by": "lost from a boat",
+    "years": 0,
+    "stand": "settle",
+    "x": 37,
+    "y": 27,
+    "height_m": 0,
+    "heading_deg": 70,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "tyre",
+    "came_by": "thrown in",
+    "years": 9,
+    "stand": "settle",
+    "x": 42,
+    "y": 22,
+    "height_m": 0,
+    "heading_deg": 20,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "anchor",
+    "came_by": "lost from a boat",
+    "years": 12,
+    "stand": "settle",
+    "x": 30,
+    "y": 31,
+    "height_m": 0,
+    "heading_deg": 140,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "tyre",
+    "came_by": "thrown in",
+    "years": 6,
+    "stand": "settle",
+    "x": 49,
+    "y": 29,
+    "height_m": 0,
+    "heading_deg": 80,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1.1,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "heaps": [
+   {
+    "look": "bottle",
+    "came_by": "thrown in",
+    "years": 5,
+    "x": 44,
+    "y": 30,
+    "radius": 10,
+    "count": 8,
+    "smallest": 1,
+    "largest": 1.2,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "brick",
+    "came_by": "fell off",
+    "years": 20,
+    "x": 56,
+    "y": 36,
+    "radius": 6,
+    "count": 14,
+    "smallest": 1,
+    "largest": 1,
+    "buried": -1,
+    "growth": -1
+   }
+  ]
+ }
+}

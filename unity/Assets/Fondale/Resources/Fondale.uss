@@ -1,0 +1,79 @@
+/* The look of the app. Sizes are for a window of 1600 by 1000 and grow with it. Every rule starts with .root, so that it wins over Unity's own theme. */
+.root { flex-grow: 1; flex-direction: column; font-size: 17px; }
+.root .unity-text-element { color: rgb(233, 240, 241); }
+.root .unity-label { margin: 0; padding: 0; }
+
+/* three tabs on top, nothing else */
+.root .top { flex-direction: row; align-items: center; height: 72px; flex-shrink: 0; padding-left: 24px; padding-right: 24px; background-color: rgb(8, 17, 22); }
+.root .title { font-size: 31px; -unity-font-style: bold; margin-right: 34px; color: rgb(255, 214, 158); }
+.root .name { font-size: 17px; flex-grow: 1; -unity-text-align: middle-right; color: rgb(150, 174, 180); }
+.root .body { flex-grow: 1; flex-shrink: 1; flex-basis: 0; flex-direction: row; }
+
+.root .side { width: 400px; flex-shrink: 0; flex-grow: 0; padding-left: 22px; padding-right: 20px; padding-top: 6px; padding-bottom: 20px; background-color: rgb(12, 24, 30); }
+.root .list { flex-grow: 1; flex-shrink: 1; flex-basis: 0; }
+.root .view { flex-grow: 1; justify-content: space-between; overflow: hidden; }
+.root .head { font-size: 21px; -unity-font-style: bold; margin-top: 20px; margin-bottom: 8px; }
+.root .row { flex-direction: row; align-items: center; margin-top: 9px; }
+.root .small { font-size: 15px; color: rgb(165, 187, 192); white-space: normal; margin-top: 7px; }
+.root .length { font-size: 17px; white-space: normal; }
+.root .said { font-size: 16px; white-space: normal; color: rgb(255, 214, 158); margin-top: 8px; }
+.root .bad { color: rgb(255, 140, 120); }
+.root .what { font-size: 16px; width: 116px; flex-shrink: 0; }
+.root .value { font-size: 16px; -unity-text-align: middle-right; width: 90px; flex-shrink: 0; }
+
+.root .unity-button { margin: 0; padding-left: 14px; padding-right: 14px; padding-top: 9px; padding-bottom: 9px; font-size: 17px; -unity-text-align: middle-center; color: rgb(233, 240, 241); background-color: rgb(32, 54, 63); border-width: 0; border-radius: 8px; }
+.root .unity-button:hover { background-color: rgb(46, 74, 85); }
+.root .unity-button:active { background-color: rgb(24, 42, 50); }
+.root .unity-button:disabled { opacity: 0.45; }
+.root .main { background-color: rgb(226, 138, 52); color: rgb(24, 14, 6); -unity-font-style: bold; }
+.root .main:hover { background-color: rgb(244, 160, 74); }
+.root .go { font-size: 21px; padding-top: 15px; padding-bottom: 15px; margin-top: 14px; flex-shrink: 0; }
+.root .on { background-color: rgb(58, 122, 134); }
+.root .on:hover { background-color: rgb(70, 140, 154); }
+.root .quiet { margin-top: 18px; padding-left: 0; background-color: rgba(0, 0, 0, 0); color: rgb(122, 190, 200); -unity-text-align: middle-left; }
+.root .quiet:hover { background-color: rgba(0, 0, 0, 0); color: rgb(170, 226, 234); }
+.root .under { margin-top: 12px; flex-shrink: 0; }
+.root .grow { flex-grow: 1; flex-basis: 0; }
+.root .gap { margin-left: 8px; }
+.root .dive { height: 132px; margin-top: 10px; border-radius: 8px; background-color: rgb(22, 40, 48); overflow: hidden; }
+.root .deep { position: absolute; font-size: 17px; -unity-font-style: bold; color: rgb(255, 255, 255); background-color: rgba(8, 18, 23, 0.9); padding: 2px 7px; border-radius: 4px; }
+.root .tab { height: 72px; font-size: 21px; padding-left: 28px; padding-right: 28px; background-color: rgba(0, 0, 0, 0); border-radius: 0; border-top-width: 4px; border-bottom-width: 4px; border-top-color: rgba(0, 0, 0, 0); border-bottom-color: rgba(0, 0, 0, 0); color: rgb(150, 174, 180); }
+.root .tab:hover { background-color: rgb(16, 32, 39); }
+.root .here { color: rgb(255, 255, 255); -unity-font-style: bold; border-bottom-color: rgb(226, 138, 52); }
+
+.root .unity-base-field { margin-left: 0; margin-right: 0; margin-bottom: 0; }
+.root .unity-base-field__input { background-color: rgb(22, 40, 48); border-width: 1px; border-color: rgb(48, 78, 88); border-radius: 8px; padding-left: 12px; padding-right: 12px; padding-top: 9px; padding-bottom: 9px; font-size: 17px; }
+.root .unity-base-popup-field__text { color: rgb(233, 240, 241); overflow: hidden; text-overflow: ellipsis; flex-shrink: 1; flex-grow: 1; font-size: 17px; -unity-text-align: middle-left; }
+.root .unity-base-popup-field__arrow { -unity-background-image-tint-color: rgb(165, 187, 192); }
+.root .words .unity-base-text-field__input { min-height: 92px; white-space: normal; -unity-text-align: upper-left; }
+.root .words .unity-text-element { white-space: normal; -unity-text-align: upper-left; }
+
+.root .unity-base-field.gap { margin-left: 18px; }
+.root .unity-base-slider { flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 26px; margin-top: 0; }
+.root .unity-base-slider .unity-base-field__input { background-color: rgba(0, 0, 0, 0); border-width: 0; padding: 0; min-height: 26px; }
+.root .unity-base-slider .unity-base-slider__tracker { position: absolute; left: 0; right: 0; top: 50%; height: 6px; margin-top: -3px; background-color: rgb(48, 78, 88); border-width: 0; border-radius: 3px; }
+.root .unity-base-slider .unity-base-slider__dragger { position: absolute; top: 50%; width: 20px; height: 20px; margin-top: -10px; margin-left: 0; background-color: rgb(255, 214, 158); border-width: 0; border-radius: 10px; }
+.root .unity-base-slider .unity-base-slider__dragger-border { opacity: 0; }
+
+/* the mission: the sonar's picture on the seabed, one bar below */
+.root .hear { align-self: flex-end; width: 600px; margin: 18px; padding: 12px; background-color: rgba(8, 18, 23, 0.84); border-radius: 12px; }
+.root .picture { height: 353px; -unity-background-scale-mode: scale-to-fit; }
+.root .knobs { margin-top: 4px; }
+.root .knobs .row { margin-top: 12px; }
+.root .knobs .small { margin-top: 2px; font-size: 14px; }
+.root .knobs .quiet { margin-top: 10px; }
+.root .bar { flex-direction: row; align-items: center; padding-left: 20px; padding-right: 20px; padding-top: 13px; padding-bottom: 13px; background-color: rgba(8, 18, 23, 0.86); }
+.root .bar .main { font-size: 21px; padding-top: 12px; padding-bottom: 12px; min-width: 150px; margin-right: 8px; }
+.root .clock { font-size: 18px; width: 140px; flex-shrink: 0; -unity-text-align: middle-right; margin-left: 12px; }
+.root .tag { position: absolute; font-size: 16px; padding-left: 9px; padding-right: 9px; padding-top: 3px; padding-bottom: 3px; background-color: rgba(8, 18, 23, 0.78); color: rgb(255, 214, 158); border-radius: 6px; }
+
+/* the results: three numbers, what it found, what the colours mean */
+.root .number { font-size: 46px; -unity-font-style: bold; margin-top: 16px; }
+.root .number.good { color: rgb(255, 178, 92); font-size: 64px; }
+.root .legend { margin-top: auto; justify-content: center; }
+.root .legend .small { margin-top: 0; }
+.root .key { width: 28px; height: 6px; border-radius: 3px; margin-left: 26px; margin-right: 10px; }
+.root .true { background-color: rgb(255, 255, 255); }
+.root .believed { background-color: rgb(255, 160, 60); }
+.root .without { background-color: rgb(120, 150, 165); }
+.root .same { background-color: rgb(110, 225, 255); }

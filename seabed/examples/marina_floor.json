@@ -1,0 +1,255 @@
+{
+ "words": "the bottom of a marina near Copenhagen, four metres deep: sand and silt, thick weed up to a metre tall in clumps and strips with bare ground between, some stones, two old tyres and a mooring block",
+ "recipe": {
+  "detail": 3,
+  "name": "Weedy floor of a marina",
+  "story": "Calm, clear enough and shallow: where a stone or a shell gives hold, weed has grown for years, and between the clumps the silt lies bare.",
+  "asked": [
+   {
+    "words": "thick weed",
+    "look": "bladderwrack",
+    "how_many": 1
+   },
+   {
+    "words": "some stones",
+    "look": "rocks",
+    "how_many": 1
+   },
+   {
+    "words": "two old tyres",
+    "look": "tyre",
+    "how_many": 2
+   },
+   {
+    "words": "a mooring block",
+    "look": "mooring block",
+    "how_many": 1
+   }
+  ],
+  "place": {
+   "kind": "marina",
+   "grain_mm": 0.12,
+   "waves_m": 0.12,
+   "waves_s": 1.6,
+   "waves_toward_deg": 200,
+   "sight_m": 5.8,
+   "salt_psu": 14,
+   "silting_cm_year": 0.2
+  },
+  "current": {
+   "toward_deg": 160,
+   "speed_m_s": 0.05
+  },
+  "water_depth_m": 4.0,
+  "bed": {
+   "kind": "sand",
+   "echo_db": -17,
+   "stones_db": 2.2,
+   "patchy_db": -1,
+   "colour": "#8f8468"
+  },
+  "relief": {
+   "slope_m": 1.2,
+   "down_toward_deg": 235,
+   "hills_m": 0.5,
+   "hills_length_m": 12,
+   "natural_cm": -1,
+   "rough_cm": 0,
+   "rough_length_m": 1,
+   "slope_over_m": 0
+  },
+  "ripples": [],
+  "mounds": [
+   {
+    "x": 30,
+    "y": 34,
+    "radius": 6,
+    "height_m": 0.4
+   }
+  ],
+  "channels": [],
+  "scars": [],
+  "patches": [
+   {
+    "x": 40,
+    "y": 30,
+    "radius": 0,
+    "kind": "bladderwrack",
+    "cover": 0.34,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 30,
+    "radius": 0,
+    "kind": "kelp",
+    "cover": 0.14,
+    "tall_m": -1
+   },
+   {
+    "x": 28,
+    "y": 22,
+    "radius": 18,
+    "kind": "seagrass",
+    "cover": 0.35,
+    "tall_m": -1
+   },
+   {
+    "x": 40,
+    "y": 30,
+    "radius": 0,
+    "kind": "turf",
+    "cover": 0.3,
+    "tall_m": -1
+   },
+   {
+    "x": 52,
+    "y": 36,
+    "radius": 16,
+    "kind": "string weed",
+    "cover": 0.2,
+    "tall_m": -1
+   },
+   {
+    "x": 44,
+    "y": 24,
+    "radius": 8,
+    "kind": "mussels",
+    "cover": 0.3,
+    "tall_m": 0
+   },
+   {
+    "x": 24,
+    "y": 44,
+    "radius": 9,
+    "kind": "shells",
+    "cover": 0.4,
+    "tall_m": 0
+   }
+  ],
+  "rocks": [
+   {
+    "x": 40,
+    "y": 30,
+    "radius": 36,
+    "per_100_m2": 14,
+    "small_m": 0.1,
+    "large_m": 0.6
+   },
+   {
+    "x": 58,
+    "y": 44,
+    "radius": 10,
+    "per_100_m2": 60,
+    "small_m": 0.12,
+    "large_m": 0.9
+   }
+  ],
+  "lines": [
+   {
+    "name": "old mooring rope",
+    "stuff": "rope",
+    "diameter_m": 0.03,
+    "points": [
+     [
+      33,
+      28
+     ],
+     [
+      36,
+      30
+     ],
+     [
+      39,
+      29.4
+     ],
+     [
+      43,
+      33
+     ]
+    ],
+    "years": 4,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "designs": [],
+  "things": [
+   {
+    "look": "tyre",
+    "came_by": "thrown in",
+    "years": 8,
+    "stand": "settle",
+    "x": 42,
+    "y": 31,
+    "height_m": 0,
+    "heading_deg": 20,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "tyre",
+    "came_by": "thrown in",
+    "years": 12,
+    "stand": "settle",
+    "x": 49,
+    "y": 26,
+    "height_m": 0,
+    "heading_deg": 100,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "mooring block",
+    "came_by": "put there",
+    "years": 15,
+    "stand": "settle",
+    "x": 33,
+    "y": 28,
+    "height_m": 0,
+    "heading_deg": 40,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   },
+   {
+    "look": "bicycle",
+    "came_by": "thrown in",
+    "years": 6,
+    "stand": "settle",
+    "x": 55,
+    "y": 34,
+    "height_m": 0,
+    "heading_deg": 70,
+    "pitch_deg": 0,
+    "roll_deg": 0,
+    "scale": 1,
+    "buried": -1,
+    "growth": -1
+   }
+  ],
+  "heaps": [
+   {
+    "look": "bottle",
+    "came_by": "thrown in",
+    "years": 5,
+    "x": 44,
+    "y": 30,
+    "radius": 12,
+    "count": 6,
+    "smallest": 1,
+    "largest": 1.2,
+    "buried": -1,
+    "growth": -1
+   }
+  ]
+ }
+}
