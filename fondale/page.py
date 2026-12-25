@@ -114,7 +114,7 @@ class Page(http.server.SimpleHTTPRequestHandler):
 
 def serve(port, browser=True):
     for k in range(port, port + 20):
-        try: s = http.server.ThreadingHTTPServer(("127.0.0.1", k), Page); break
+        try: s = http.server.ThreadingHTTPServer((os.environ.get("FONDALE_HOST", "127.0.0.1"), k), Page); break      # FONDALE_HOST=0.0.0.0 only inside a container whose port is published to this computer alone
         except OSError: continue   # taken, perhaps by another Fondale
     u = f"http://localhost:{k}"; print("Fondale is open in your browser at", u, "\nLeave this terminal open. Ctrl C ends it.", flush=True); browser and webbrowser.open(u)
     try: s.serve_forever()

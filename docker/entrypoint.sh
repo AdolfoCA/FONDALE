@@ -10,6 +10,7 @@
 #   anything else            is run as it stands, with ROS 2 switched on:  bash,  ros2 topic list
 set -e
 source /opt/ros/humble/setup.bash
+if [ -f /opt/marine_ws/install/setup.bash ]; then source /opt/marine_ws/install/setup.bash; fi
 cd /fondale
 case "${1:-app}" in
   app) shift || true; exec python3 -m fondale app --quiet "$@" ;;

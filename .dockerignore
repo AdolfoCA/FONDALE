@@ -10,7 +10,8 @@ unity/Library
 unity/Temp
 unity/Logs
 unity/obj
-missions/*.mcap
+worlds
+missions
 trial
 trial_guidelines
 docker/fondale.env
